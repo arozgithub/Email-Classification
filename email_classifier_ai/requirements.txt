@@ -1,0 +1,32 @@
+# =====================================================================
+# Email Classifier AI – requirements.txt
+# Install with:  pip install -r requirements.txt
+# =====================================================================
+
+# ── Email parsing ──────────────────────────────────────────────────
+extract-msg>=0.48.0          # Parse Outlook .msg files
+compressed-rtf>=1.0.6        # RTF body decoding (extract-msg dependency)
+
+# ── AI / LLM ──────────────────────────────────────────────────────
+openai>=1.30.0               # OpenAI & Azure OpenAI API client
+
+# ── Data handling ─────────────────────────────────────────────────
+pandas>=2.0.0
+python-dateutil>=2.8.2       # Robust date parsing
+
+# ── Dashboard UI ──────────────────────────────────────────────────
+streamlit>=1.35.0
+plotly>=5.20.0               # Interactive charts
+
+# ── Progress & logging ────────────────────────────────────────────
+tqdm>=4.66.0
+
+# ── Public tunnel ─────────────────────────────────────────────────
+pyngrok>=7.0.0               # ngrok tunnel for public URL
+
+# ── Standard library modules used (included for reference) ─────────
+# sqlite3   – built-in, no install needed
+# hashlib   – built-in
+# logging   – built-in
+# pathlib   – built-in
+# threading – built-in

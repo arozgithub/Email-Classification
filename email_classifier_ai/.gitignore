@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Database & generated data files
+email_results.db
+results.csv
+finder_state.json
+uc_ranking_state.json
+mece_analysis_state.json
+classifier.log
+
+# Large email data folder
+Calldesk Mailbox_request/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+*.code-workspace

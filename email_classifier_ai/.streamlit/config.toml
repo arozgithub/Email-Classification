@@ -1,0 +1,2 @@
+[server]
+maxUploadSize = 3072   # 3 GB in megabytes
